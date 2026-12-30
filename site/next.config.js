@@ -10,7 +10,7 @@ const nextConfig = {
   },
   reactStrictMode: true,
   output: 'export',
-  basePath: '/kasmregistry',
+  basePath: '/kasmregistry/1.1',
   trailingSlash: true,
   images: {
     unoptimized: true,
