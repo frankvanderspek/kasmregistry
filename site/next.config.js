@@ -9,7 +9,6 @@ const nextConfig = {
     contactUrl: 'https://github.com/frankvanderspek/kasregistry',
   },
   reactStrictMode: true,
-  output: 'export',
   basePath: '/kasmregistry/1.1',
   trailingSlash: true,
   images: {
